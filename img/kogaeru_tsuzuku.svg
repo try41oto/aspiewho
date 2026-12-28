@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" width="400" height="380"><g transform="translate(35,140)">
+<g stroke="#1f6b32" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M70 168 Q22 150 12 196 Q54 190 82 182 Z" fill="#7fd45a"/>
+ <ellipse cx="190" cy="168" rx="108" ry="52" fill="#7fd45a"/>
+ <path d="M96 196 q-26 14 0 28 h56 q10 -20 -8 -34z" fill="#7fd45a"/><path d="M270 196 q26 14 0 28 h-56 q-10 -20 8 -34z" fill="#7fd45a"/>
+ <ellipse cx="196" cy="118" rx="96" ry="66" fill="#8be065"/>
+ <circle cx="152" cy="66" r="30" fill="#8be065"/><circle cx="244" cy="66" r="30" fill="#8be065"/>
+ <circle cx="152" cy="66" r="21" fill="#fff" stroke-width="5"/><circle cx="244" cy="66" r="21" fill="#fff" stroke-width="5"/>
+ <circle cx="157" cy="71" r="10" fill="#222" stroke-width="0"/><circle cx="239" cy="71" r="10" fill="#222" stroke-width="0"/>
+ <path d="M156 124 Q198 160 240 124" fill="#f08a7a"/>
+ <circle cx="130" cy="128" r="13" fill="#ffb3a7" stroke-width="0" opacity=".75"/><circle cx="262" cy="128" r="13" fill="#ffb3a7" stroke-width="0" opacity=".75"/>
+</g>
+</g><g stroke="#2b8a3e" stroke-width="7" stroke-linejoin="round" fill="#fff"><path d="M190 104 L214 142 L246 104 Z"/><rect x="10" y="6" width="380" height="104" rx="34"/></g><path d="M190 104 L214 142 L246 104 Z" fill="#fff" transform="translate(0,-9)"/><text x="200.0" y="75.28" font-size="48" fill="#2b8a3e" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Noto Sans CJK JP,Meiryo,sans-serif" font-weight="900" text-anchor="middle">まだまだ続くよ</text></svg>

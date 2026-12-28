@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" width="560" height="640"><g transform="translate(0,122)">
+<g stroke="#1f6b32" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M70 478 q-44 18 -10 36 h104 q20 -30 -12 -46z" fill="#7fd45a"/><path d="M290 478 q44 18 10 36 h-104 q-20 -30 12 -46z" fill="#7fd45a"/>
+ <ellipse cx="180" cy="370" rx="150" ry="105" fill="#7fd45a"/>
+ <ellipse cx="180" cy="396" rx="92" ry="66" fill="#d8f5c6" stroke-width="0"/>
+ <ellipse cx="180" cy="235" rx="165" ry="108" fill="#8be065"/>
+ <circle cx="96" cy="140" r="58" fill="#8be065"/><circle cx="264" cy="140" r="58" fill="#8be065"/>
+ <circle cx="96" cy="140" r="44" fill="#fff"/><circle cx="264" cy="140" r="44" fill="#fff"/>
+ <circle cx="104" cy="132" r="21" fill="#222" stroke-width="0"/><circle cx="272" cy="132" r="21" fill="#222" stroke-width="0"/>
+ <circle cx="112" cy="124" r="7" fill="#fff" stroke-width="0"/><circle cx="280" cy="124" r="7" fill="#fff" stroke-width="0"/>
+ <path d="M104 262 q76 62 152 0" fill="#f08a7a"/>
+ <circle cx="52" cy="248" r="24" fill="#ffb3a7" stroke-width="0" opacity=".75"/><circle cx="308" cy="248" r="24" fill="#ffb3a7" stroke-width="0" opacity=".75"/>
+ <path d="M300 372 q76 -40 58 -122" fill="none" stroke="#7fd45a" stroke-width="42"/><circle cx="352" cy="234" r="30" fill="#7fd45a"/>
+</g>
+<g font-family="Noto Sans CJK JP" font-weight="900" text-anchor="middle">
+ <text x="462" y="400" font-size="230" fill="#e8590c" stroke="#fff" stroke-width="14" paint-order="stroke">？</text>
+ <text x="506" y="96" font-size="86" fill="#7048e8" stroke="#fff" stroke-width="10" paint-order="stroke">？</text>
+ <text x="404" y="64" font-size="60" fill="#e67700" stroke="#fff" stroke-width="8" paint-order="stroke">？</text>
+</g>
+</g><g stroke="#e8590c" stroke-width="7" stroke-linejoin="round" fill="#fff"><path d="M150 112 L176 154 L212 112 Z"/><rect x="10" y="6" width="540" height="112" rx="34"/></g><path d="M150 112 L176 154 L212 112 Z" fill="#fff" transform="translate(0,-9)"/><text x="280.0" y="80.0" font-size="50" fill="#e8590c" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Noto Sans CJK JP,Meiryo,sans-serif" font-weight="900" text-anchor="middle">いっしょに考えよう！</text></svg>

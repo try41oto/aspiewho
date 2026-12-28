@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 210" width="330" height="210"><style>.m{animation:s 2.6s ease-in-out infinite;transform-origin:50% 60%}@keyframes s{0%,100%{transform:translate(0,4px) rotate(-3deg)}50%{transform:translate(0,-6px) rotate(3deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g class="m">
+<g stroke="#1f6b32" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M130 118 Q80 52 18 98 Q74 150 134 138 Z" fill="#7fd45a"/>
+ <ellipse cx="205" cy="116" rx="86" ry="68" fill="#8be065"/>
+ <circle cx="178" cy="66" r="25" fill="#8be065"/><circle cx="236" cy="68" r="25" fill="#8be065"/>
+ <circle cx="178" cy="66" r="17" fill="#fff" stroke-width="5"/><circle cx="236" cy="68" r="17" fill="#fff" stroke-width="5"/>
+ <circle cx="182" cy="70" r="8" fill="#222" stroke-width="0"/><circle cx="232" cy="72" r="8" fill="#222" stroke-width="0"/>
+ <path d="M176 128 Q206 154 238 128" fill="none"/>
+ <circle cx="152" cy="124" r="11" fill="#ffb3a7" stroke-width="0" opacity=".75"/><circle cx="262" cy="124" r="11" fill="#ffb3a7" stroke-width="0" opacity=".75"/>
+</g>
+<g fill="none" stroke="#7bb6ff" stroke-width="5"><circle cx="290" cy="40" r="9"/><circle cx="272" cy="14" r="6"/><circle cx="302" cy="76" r="5"/></g>
+</g></svg>
