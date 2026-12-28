@@ -1,2 +1,23 @@
 __pycache__/
 *.pyc
+
+# 鍵・ログイン情報(公開リポジトリなので、間違って入らないようにする)
+.env
+*.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+rclone.conf
+client_secret*.json
+credentials*.json
+token*.json
+cookies*.json
+storage_state*.json
+CLAUDE.local.md
+
+# 内部のデータ・記録
+accounts.json
+queue.txt
+logs/
+*.log
